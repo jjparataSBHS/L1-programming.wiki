@@ -1,8 +1,9 @@
-program = catch the falling fruit
+program = dodge the falling objects
 
 how to play...
+use W A S D or the arrow keys
 
 how to win...
-
+do not get hit by the different objects
 how to lose...
-
+getting hit by the falling objects
