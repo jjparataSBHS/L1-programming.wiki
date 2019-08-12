@@ -1,9 +1,9 @@
-program = dodge the falling objects
+program = catch the falling objects the falling objects
 
 how to play...
 use W A S D or the arrow keys
 
 how to win...
-do not get hit by the different objects
+collect all of the different objects
 how to lose...
-getting hit by the falling objects
+if you miss 5 items you will die in game
