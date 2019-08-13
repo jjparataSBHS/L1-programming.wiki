@@ -1,4 +1,4 @@
-program = catch the falling objects the falling objects
+program = catch the falling objects
 
 how to play...
 use W A S D or the arrow keys
