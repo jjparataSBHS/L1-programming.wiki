@@ -1,4 +1,4 @@
-program = catch the falling objects
+program = catch the falling objects/projectiles
 
 how to play...
 use W A S D to collect all of the objects/projectiles
