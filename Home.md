@@ -1,9 +1,9 @@
 program = catch the falling objects
 
 how to play...
-use W A S D or the arrow keys
+use W A S D to collect all of the objects/projectiles
 
 how to win...
-collect all of the different objects
+collect all of the different objects/projectiles
 how to lose...
 if you miss 5 items you will die in game
