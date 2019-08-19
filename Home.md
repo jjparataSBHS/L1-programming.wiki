@@ -1,9 +1,9 @@
-program = catch the falling objects/projectiles
+program = catch the falling green objects
 
 how to play...
-use W A S D to collect all of the objects/projectiles
+use W A S D to collect all of the green objects
 
 how to win...
-collect all of the different objects/projectiles
+collect all of the different green objects
 how to lose...
 if you miss 5 items you will die in game
