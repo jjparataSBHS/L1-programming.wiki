@@ -1,9 +1,9 @@
-program = catch the falling green objects
+program = dodge the falling objects
 
 how to play...
-use W A S D to collect all of the green objects
+use W A S D to dodge all of the  objects
 
 how to win...
-collect all of the different green objects
+dodge all of the different objects
 how to lose...
-if you miss 5 items you will die in game
+if you get hit by 5 items then gameover
